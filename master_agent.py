@@ -789,6 +789,7 @@ def main():
     threading.Thread(target=TelegramBridge.poll_forever, daemon=True).start()
 
     show_menu()
+    cmd=""
     while True:
         try:
             if cmd == "q":
