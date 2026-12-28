@@ -791,7 +791,6 @@ def main():
     show_menu()
     while True:
         try:
-            cmd = input("\nCommand (gbp / autopilot / discuss / scale <id> / dept <1-10> / 1-80 / status / list / q): ").strip().lower()
             if cmd == "q":
                 print("Shutting down Zargar AI v6.1...")
                 break
